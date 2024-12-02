@@ -49,7 +49,7 @@ CREATE_ROOM <name>
 - `name`: the name of the room to be created
 ##### Response
 - `OK`: the server created the room and added the client to it
-- `ERROR <code>`: an error occured while creating the room. The error is an integer between 1 and 2 inclusive. The error codes are as follow:
+- `ERROR <code>`: an error occured while creating the room. The error is an integer between 1 and 3 inclusive. The error codes are as follow:
   - 1: the name is empty
   - 2: the specified name is already used
   - 3: user already in a room
