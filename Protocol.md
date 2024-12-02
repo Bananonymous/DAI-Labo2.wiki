@@ -23,7 +23,7 @@ After the client has provided a username, it can starts sending messages to the 
 On the reception of a message the server will verify the content of the messages sent over by the clients to ensure that they are valid.<br>
 <COMMAND> <content>
 
-Once the message has been verified the server will execute the specified COMMAND if found and send an OK-message to the requester (client) or an ERROR-message otherwise.
+Once the message has been verified the server will execute the specified COMMAND if found and send an OK-message to the requester (client) or an INVALID-message otherwise.
 
 Once a client has disconnected, the server must close the connection and remove the client from the list of connected clients and from the rooms its associated with.
 
