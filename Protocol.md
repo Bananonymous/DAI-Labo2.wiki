@@ -1,22 +1,3 @@
----
-title: Yet Another Simple Messaging Application<br>
-abbrev: YASMA<br>
-lang: en
-# date: 2024-11-29
-author:
-- role: editor<br>
-  ins: Bananonymous<br>
-  name: Léon Surbeck<br>
-  org: HEIG-VD<br>
-  country: CH<br>
-  url: https://github.com/Bananonymous
-- role: editor<br>
-  ins: Syseria<br>
-  name: Nicolas Carbonara<br>
-  org: HEIG-VD<br>
-  country: CH<br>
-  url: https://github.com/Syseria
-
 # Introduction
 
 This protocol is written in the context of the second *Practical Work* of the [DAI course](https://github.com/heig-vd-dai-course/heig-vd-dai-course/blob/main/16-practical-work-2/PRESENTATION.md) of HEIG-VD.<br>
