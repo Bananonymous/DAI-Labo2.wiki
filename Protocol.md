@@ -63,9 +63,10 @@ JOIN_ROOM <name>
 - `name`: the name of the room
 ##### Response
 - `OK`: the server  adds the client to the specified room
-- `ERROR <code>`: an error occured while joing the room. The error is an integer between 1 and 2 inclusive. The error codes are as follow:
+- `ERROR <code>`: an error occured while joing the room. The error is an integer between 1 and 3 inclusive. The error codes are as follow:
   - 1: the name is empty
   - 2: the specified name was not found
+  - 3: user already in a room
 
 #### Leaving a room
 The server removes the requesting client from the current room it is in.
