@@ -117,6 +117,6 @@ The server closes the connection to the client.
 QUIT
 ```
 ##### Response
-- `OK`: the server closes the connection
+None
 
 ## Section 4 - Examples
