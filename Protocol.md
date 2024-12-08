@@ -120,3 +120,4 @@ QUIT
 None
 
 ## Section 4 - Examples
+![Functional behavior](https://github.com/Bananonymous/DAI-Labo2/blob/main/Diagrams/FunctionalExemple.drawio.svg)
